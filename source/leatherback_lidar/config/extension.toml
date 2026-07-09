@@ -1,0 +1,23 @@
+[package]
+
+version = "0.1.0"
+category = "isaaclab"
+readme  = "README.md"
+
+title       = "Leatherback LiDAR Maze Navigation"
+author      = "Nepher Robotics"
+maintainer  = "Nepher Robotics"
+description = "End-to-end LiDAR-based navigation for the Leatherback Ackermann robot in a procedurally generated maze."
+repository  = ""
+keywords    = ["leatherback", "navigation", "lidar", "ackermann", "maze", "isaaclab"]
+
+[dependencies]
+"isaaclab"        = {}
+"isaaclab_assets" = {}
+"isaaclab_rl"     = {}
+"isaaclab_tasks"  = {}
+
+[[python.module]]
+name = "leatherback_lidar"
+
+[isaac_lab_settings]
