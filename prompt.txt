@@ -1,0 +1,37 @@
+Transform this CCTV image into a new realistic surveillance training sample.
+
+This image will be used to train a YOLO object detection model.
+
+Preserve all target objects:
+balaclava, hoodie, glove, bat, spray paint, graffiti.
+
+Do not change object categories.
+
+Create realistic variation:
+- different CCTV camera position
+- different focal length
+- different person poses
+- different object orientations
+- different weather
+- different illumination
+- different background environment
+- realistic occlusion
+- realistic motion blur
+- realistic compression artifacts
+
+Maintain accurate object boundaries and visibility.
+
+The output must look like a real security camera frame, not an AI-generated image.
+
+Prioritize:
+object detection accuracy,
+clear object features,
+realistic variation,
+dataset diversity.
+
+Avoid:
+cartoon style,
+unrealistic textures,
+extra objects,
+wrong anatomy,
+fake details.

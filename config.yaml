@@ -1,0 +1,6 @@
+model: gemini-2.5-flash-image
+workers: 20
+max_retries: 5
+input_dir: input
+output_dir: output
+total_outputs: 500
